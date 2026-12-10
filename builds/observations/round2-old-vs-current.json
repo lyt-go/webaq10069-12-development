@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-10T01:50:54.790Z",
+  "host-round1": {
+    "dir": "/workspace/builds/host-dist",
+    "fileCount": 7,
+    "totalBytes": 205479
+  },
+  "current-uncompressed": {
+    "dir": "/workspace/builds/current-dist",
+    "fileCount": 7,
+    "totalBytes": 441566
+  },
+  "fileCountMatch": true,
+  "allIdentical": false,
+  "entries": [
+    {
+      "file": "assets/app-B7kcLYLw.css",
+      "identical": false,
+      "host-round1": null,
+      "current-uncompressed": {
+        "bytes": 9778,
+        "sha256": "623e5276d1c041755658f70fedf611203037bd7bfb58c2357ab4fb1e231ee2cc"
+      }
+    },
+    {
+      "file": "assets/app-C3R7SdLY.js",
+      "identical": false,
+      "host-round1": null,
+      "current-uncompressed": {
+        "bytes": 426588,
+        "sha256": "9267dbed7a74e752884c0e985a8c37e2c7e6ddcfce7b354985ecefc22fcb91e8"
+      }
+    },
+    {
+      "file": "assets/app-CQm_8LAT.js",
+      "identical": false,
+      "host-round1": {
+        "bytes": 193913,
+        "sha256": "2e97713ea299365f5878c442b038f2b1becb7a4a230f1e37a63e0f0dd7f5f060"
+      },
+      "current-uncompressed": null
+    },
+    {
+      "file": "assets/app-DA3e-smK.css",
+      "identical": false,
+      "host-round1": {
+        "bytes": 8162,
+        "sha256": "6c1c4327d86d8db835e185e2b1542aa55729e5693c28ffacfbd0744d12865b79"
+      },
+      "current-uncompressed": null
+    },
+    {
+      "file": "assets/desk-COTjI617.js",
+      "identical": false,
+      "host-round1": {
+        "bytes": 1289,
+        "sha256": "33a6fdfe1095fdddd7431c605ee68bf90964b19ee89cd1232b92b897b6168d17"
+      },
+      "current-uncompressed": null
+    },
+    {
+      "file": "assets/desk-DAsk4np7.js",
+      "identical": false,
+      "host-round1": null,
+      "current-uncompressed": {
+        "bytes": 2399,
+        "sha256": "6bbbaa3e18a14652c09cf9050f6d2a5c654510d8d3a37628b0fdea98819eaac7"
+      }
+    },
+    {
+      "file": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+      "identical": false,
+      "host-round1": {
+        "bytes": 711,
+        "sha256": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0"
+      },
+      "current-uncompressed": null
+    },
+    {
+      "file": "assets/modulepreload-polyfill-DaKOjhqt.js",
+      "identical": false,
+      "host-round1": null,
+      "current-uncompressed": {
+        "bytes": 1261,
+        "sha256": "2fdd90ba476b7bc7abebdbf9ff722920758b79b7404e41225159ab266fefd76b"
+      }
+    },
+    {
+      "file": "assets/profile-Ozp2hvNy.js",
+      "identical": false,
+      "host-round1": {
+        "bytes": 279,
+        "sha256": "c459cca28f2135cda9262ce8fa9616821a63b152d04e109e16dc4ffd082cdacb"
+      },
+      "current-uncompressed": null
+    },
+    {
+      "file": "assets/profile-xM3LULrv.js",
+      "identical": false,
+      "host-round1": null,
+      "current-uncompressed": {
+        "bytes": 415,
+        "sha256": "473e80afdce35ee39fbe5c80a63e0260bbb57e4b45b22dbe07bd4950a7a322dc"
+      }
+    },
+    {
+      "file": "desk.html",
+      "identical": false,
+      "host-round1": {
+        "bytes": 580,
+        "sha256": "cff0b3e0d180b25c8c677e4a4d73d039ab00e9339eac39ae6ada29e19ca22d5e"
+      },
+      "current-uncompressed": {
+        "bytes": 580,
+        "sha256": "e0ba1c165f6c9193ec9943a22e384299eca84e0d39ee5d3492d275e7e592aed0"
+      }
+    },
+    {
+      "file": "index.html",
+      "identical": false,
+      "host-round1": {
+        "bytes": 545,
+        "sha256": "88ebeaacada16a610d2eafe9cd0b5c48e288291d165b2dae8b14f2501af1b947"
+      },
+      "current-uncompressed": {
+        "bytes": 545,
+        "sha256": "894dcd14a6ce63acb86a20ad310733963fd35f710d6ec7224ebc6e18ddc6f630"
+      }
+    }
+  ]
+}

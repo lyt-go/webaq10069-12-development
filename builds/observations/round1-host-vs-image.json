@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-10T01:45:05.574Z",
+  "host": {
+    "dir": "/workspace/builds/host-dist",
+    "fileCount": 7,
+    "totalBytes": 205479
+  },
+  "image": {
+    "dir": "/workspace/builds/image-dist",
+    "fileCount": 7,
+    "totalBytes": 205479
+  },
+  "fileCountMatch": true,
+  "allIdentical": true,
+  "entries": [
+    {
+      "file": "assets/app-CQm_8LAT.js",
+      "identical": true,
+      "host": {
+        "bytes": 193913,
+        "sha256": "2e97713ea299365f5878c442b038f2b1becb7a4a230f1e37a63e0f0dd7f5f060"
+      },
+      "image": {
+        "bytes": 193913,
+        "sha256": "2e97713ea299365f5878c442b038f2b1becb7a4a230f1e37a63e0f0dd7f5f060"
+      }
+    },
+    {
+      "file": "assets/app-DA3e-smK.css",
+      "identical": true,
+      "host": {
+        "bytes": 8162,
+        "sha256": "6c1c4327d86d8db835e185e2b1542aa55729e5693c28ffacfbd0744d12865b79"
+      },
+      "image": {
+        "bytes": 8162,
+        "sha256": "6c1c4327d86d8db835e185e2b1542aa55729e5693c28ffacfbd0744d12865b79"
+      }
+    },
+    {
+      "file": "assets/desk-COTjI617.js",
+      "identical": true,
+      "host": {
+        "bytes": 1289,
+        "sha256": "33a6fdfe1095fdddd7431c605ee68bf90964b19ee89cd1232b92b897b6168d17"
+      },
+      "image": {
+        "bytes": 1289,
+        "sha256": "33a6fdfe1095fdddd7431c605ee68bf90964b19ee89cd1232b92b897b6168d17"
+      }
+    },
+    {
+      "file": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+      "identical": true,
+      "host": {
+        "bytes": 711,
+        "sha256": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0"
+      },
+      "image": {
+        "bytes": 711,
+        "sha256": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0"
+      }
+    },
+    {
+      "file": "assets/profile-Ozp2hvNy.js",
+      "identical": true,
+      "host": {
+        "bytes": 279,
+        "sha256": "c459cca28f2135cda9262ce8fa9616821a63b152d04e109e16dc4ffd082cdacb"
+      },
+      "image": {
+        "bytes": 279,
+        "sha256": "c459cca28f2135cda9262ce8fa9616821a63b152d04e109e16dc4ffd082cdacb"
+      }
+    },
+    {
+      "file": "desk.html",
+      "identical": true,
+      "host": {
+        "bytes": 580,
+        "sha256": "cff0b3e0d180b25c8c677e4a4d73d039ab00e9339eac39ae6ada29e19ca22d5e"
+      },
+      "image": {
+        "bytes": 580,
+        "sha256": "cff0b3e0d180b25c8c677e4a4d73d039ab00e9339eac39ae6ada29e19ca22d5e"
+      }
+    },
+    {
+      "file": "index.html",
+      "identical": true,
+      "host": {
+        "bytes": 545,
+        "sha256": "88ebeaacada16a610d2eafe9cd0b5c48e288291d165b2dae8b14f2501af1b947"
+      },
+      "image": {
+        "bytes": 545,
+        "sha256": "88ebeaacada16a610d2eafe9cd0b5c48e288291d165b2dae8b14f2501af1b947"
+      }
+    }
+  ]
+}

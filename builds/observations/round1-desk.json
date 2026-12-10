@@ -1,0 +1,73 @@
+{
+  "openedAt": "2026-12-10T01:50:06.021Z",
+  "url": "http://127.0.0.1:8137/desk.html",
+  "coldStart": "全新浏览器上下文 + Network.setCacheDisabled(true)",
+  "initialLoad": {
+    "navigationStatus": 200,
+    "expectSelectorFound": true,
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8137/desk.html",
+        "status": 200,
+        "type": "Document",
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "encodedDataLength": 766
+      },
+      {
+        "url": "http://127.0.0.1:8137/assets/modulepreload-polyfill-B5Qt9EMX.js",
+        "status": 200,
+        "type": "Script",
+        "mimeType": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "encodedDataLength": 903
+      },
+      {
+        "url": "http://127.0.0.1:8137/assets/desk-COTjI617.js",
+        "status": 200,
+        "type": "Script",
+        "mimeType": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "encodedDataLength": 1482
+      }
+    ],
+    "resourceTiming": [
+      {
+        "name": "http://127.0.0.1:8137/assets/desk-COTjI617.js",
+        "transferSize": 1589,
+        "encodedBodySize": 1289,
+        "decodedBodySize": 1289
+      },
+      {
+        "name": "http://127.0.0.1:8137/assets/modulepreload-polyfill-B5Qt9EMX.js",
+        "transferSize": 1011,
+        "encodedBodySize": 711,
+        "decodedBodySize": 711
+      }
+    ],
+    "navigationTiming": {
+      "name": "http://127.0.0.1:8137/desk.html",
+      "transferSize": 880,
+      "encodedBodySize": 580,
+      "decodedBodySize": 580
+    },
+    "totalEncodedBytes": 3151
+  },
+  "interaction": {
+    "click": "#open",
+    "extraRequests": [
+      {
+        "url": "http://127.0.0.1:8137/assets/profile-Ozp2hvNy.js",
+        "status": 200,
+        "type": "Script",
+        "encodedDataLength": 471
+      }
+    ],
+    "extraEncodedBytes": 471,
+    "profileRendered": true,
+    "totalAfterInteraction": 3622
+  }
+}

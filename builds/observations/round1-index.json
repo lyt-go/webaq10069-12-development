@@ -1,0 +1,75 @@
+{
+  "openedAt": "2026-12-10T01:49:59.029Z",
+  "url": "http://127.0.0.1:8137/",
+  "coldStart": "全新浏览器上下文 + Network.setCacheDisabled(true)",
+  "initialLoad": {
+    "navigationStatus": 200,
+    "expectSelectorFound": true,
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8137/",
+        "status": 200,
+        "type": "Document",
+        "mimeType": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "encodedDataLength": 731
+      },
+      {
+        "url": "http://127.0.0.1:8137/assets/app-DA3e-smK.css",
+        "status": 200,
+        "type": "Stylesheet",
+        "mimeType": "text/css",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "encodedDataLength": 8348
+      },
+      {
+        "url": "http://127.0.0.1:8137/assets/modulepreload-polyfill-B5Qt9EMX.js",
+        "status": 200,
+        "type": "Script",
+        "mimeType": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "encodedDataLength": 903
+      },
+      {
+        "url": "http://127.0.0.1:8137/assets/app-CQm_8LAT.js",
+        "status": 200,
+        "type": "Script",
+        "mimeType": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "encodedDataLength": 194108
+      }
+    ],
+    "resourceTiming": [
+      {
+        "name": "http://127.0.0.1:8137/assets/app-CQm_8LAT.js",
+        "transferSize": 194213,
+        "encodedBodySize": 193913,
+        "decodedBodySize": 193913
+      },
+      {
+        "name": "http://127.0.0.1:8137/assets/modulepreload-polyfill-B5Qt9EMX.js",
+        "transferSize": 1011,
+        "encodedBodySize": 711,
+        "decodedBodySize": 711
+      },
+      {
+        "name": "http://127.0.0.1:8137/assets/app-DA3e-smK.css",
+        "transferSize": 8462,
+        "encodedBodySize": 8162,
+        "decodedBodySize": 8162
+      }
+    ],
+    "navigationTiming": {
+      "name": "http://127.0.0.1:8137/",
+      "transferSize": 845,
+      "encodedBodySize": 545,
+      "decodedBodySize": 545
+    },
+    "totalEncodedBytes": 204090
+  },
+  "interaction": null
+}

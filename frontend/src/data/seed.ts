@@ -216,6 +216,26 @@ export const SEED_ROWS: Record<string, EntryRow[]> = {
       "id": 5, "status": "草稿", "pending": true, "abnormal": false,
       "分片编号": "SIZE-0005", "压缩前": "2.5MB", "压缩后": "1.8MB",
       "登记编号": "SIZE-0005", "负责人": "张三", "生效版本": "2.5.0-alpha", "附注": "新拆包报告页面超大，需紧急处理"
+    },
+    {
+      "id": 6, "status": "已确认", "pending": false, "abnormal": false,
+      "分片编号": "SIZE-0006", "压缩前": "198.57KB", "压缩后": "198.57KB",
+      "登记编号": "SIZE-0006", "负责人": "赵六", "生效版本": "1.0.0", "附注": "旧基准统计结算（已办结）：入口 /（index.html）冷打开响应体合计203331B=198.57KB，线上实收204090B；宿主与镜像制品一致共用该基准；无传输压缩，压缩前后相同"
+    },
+    {
+      "id": 7, "status": "已确认", "pending": false, "abnormal": false,
+      "分片编号": "SIZE-0007", "压缩前": "2.52KB", "压缩后": "2.52KB",
+      "登记编号": "SIZE-0007", "负责人": "赵六", "生效版本": "1.0.0", "附注": "旧基准统计结算（已办结）：入口 /desk.html 冷打开响应体合计2580B=2.52KB，线上实收3151B；交互异步分块 profile-Ozp2hvNy.js 另计279B；无传输压缩，压缩前后相同"
+    },
+    {
+      "id": 8, "status": "待确认", "pending": true, "abnormal": false,
+      "分片编号": "SIZE-0008", "压缩前": "427.9KB", "压缩后": "427.9KB",
+      "登记编号": "SIZE-0008", "负责人": "赵六", "生效版本": "1.0.1", "附注": "当前发布另起一笔统计（待结算）：入口 /（index.html）冷打开响应体合计438172B=427.90KB，线上实收438932B；无压缩制品，压缩前后相同；不得沿用 SIZE-0006 的字节数"
+    },
+    {
+      "id": 9, "status": "待确认", "pending": true, "abnormal": false,
+      "分片编号": "SIZE-0009", "压缩前": "4.14KB", "压缩后": "4.14KB",
+      "登记编号": "SIZE-0009", "负责人": "赵六", "生效版本": "1.0.1", "附注": "当前发布另起一笔统计（待结算）：入口 /desk.html 冷打开响应体合计4240B=4.14KB，线上实收4812B；交互异步分块 profile-xM3LULrv.js 另计415B；无压缩制品，压缩前后相同；不得沿用 SIZE-0007 的字节数"
     }
   ],
   "dead": [
@@ -437,6 +457,26 @@ export const SEED_ROWS: Record<string, EntryRow[]> = {
       "id": 5, "status": "草稿", "pending": true, "abnormal": false,
       "报告标题": "V2.5.0压缩算法对比实验", "分析版本": "2.5.0-alpha", "改善建议": "brotli对比gzip可节省额外12%体积",
       "登记编号": "REPO-0005", "负责人": "赵六", "生效版本": "2.5.0-alpha", "附注": "压缩算法实验初期报告"
+    },
+    {
+      "id": 6, "status": "已确认", "pending": false, "abnormal": false,
+      "报告标题": "宿主与镜像制品冷打开观测 工作台入口", "分析版本": "1.0.0", "改善建议": "冷打开工作台入口实收204090字节（4个响应，响应体合计203331字节），宿主与镜像两套制品逐字节一致，可共用同一体积基准",
+      "登记编号": "REPO-0006", "负责人": "王五", "生效版本": "1.0.0", "附注": "入口 /（index.html）：index.html 545B、app-CQm_8LAT.js 193913B、app-DA3e-smK.css 8162B、modulepreload-polyfill-B5Qt9EMX.js 711B；原始观测 builds/observations/round1-index.json"
+    },
+    {
+      "id": 7, "status": "已确认", "pending": false, "abnormal": false,
+      "报告标题": "宿主与镜像制品冷打开观测 现场路线图册入口", "分析版本": "1.0.0", "改善建议": "冷打开现场路线图册入口实收3151字节（3个响应，响应体合计2580字节），点击查看后异步分块追加279字节，宿主与镜像两套制品逐字节一致",
+      "登记编号": "REPO-0007", "负责人": "王五", "生效版本": "1.0.0", "附注": "入口 /desk.html：desk.html 580B、desk-COTjI617.js 1289B、modulepreload-polyfill-B5Qt9EMX.js 711B；交互加载 profile-Ozp2hvNy.js 279B；原始观测 builds/observations/round1-desk.json"
+    },
+    {
+      "id": 8, "status": "待确认", "pending": true, "abnormal": false,
+      "报告标题": "当前发布无压缩制品冷打开观测 工作台入口", "分析版本": "1.0.1", "改善建议": "冷打开工作台入口实收438932字节（4个响应，响应体合计438172字节），较旧基准响应体203331字节增加234841字节，增幅来自无压缩制品，不得沿用旧基准字节数",
+      "登记编号": "REPO-0008", "负责人": "赵六", "生效版本": "1.0.1", "附注": "入口 /（index.html）：index.html 545B、app-C3R7SdLY.js 426588B、app-B7kcLYLw.css 9778B、modulepreload-polyfill-DaKOjhqt.js 1261B；原始观测 builds/observations/round2-index.json"
+    },
+    {
+      "id": 9, "status": "待确认", "pending": true, "abnormal": false,
+      "报告标题": "当前发布无压缩制品冷打开观测 现场路线图册入口", "分析版本": "1.0.1", "改善建议": "冷打开现场路线图册入口实收4812字节（3个响应，响应体合计4240字节），点击查看后异步分块追加415字节，较旧基准2580字节增加1660字节",
+      "登记编号": "REPO-0009", "负责人": "赵六", "生效版本": "1.0.1", "附注": "入口 /desk.html：desk.html 580B、desk-DAsk4np7.js 2399B、modulepreload-polyfill-DaKOjhqt.js 1261B；交互加载 profile-xM3LULrv.js 415B；原始观测 builds/observations/round2-desk.json"
     }
   ],
   "compare2": [
@@ -464,6 +504,16 @@ export const SEED_ROWS: Record<string, EntryRow[]> = {
       "id": 5, "status": "草稿", "pending": true, "abnormal": false,
       "基准版本": "2.1.0", "对比版本": "2.4.0-beta1", "体积差异": "2.3MB",
       "登记编号": "COMP-0005", "负责人": "张三", "生效版本": "2.4.0-beta1", "附注": "跨大版本对比，增量过大"
+    },
+    {
+      "id": 6, "status": "已确认", "pending": false, "abnormal": false,
+      "基准版本": "1.0.0", "对比版本": "1.0.0", "体积差异": "0KB",
+      "登记编号": "COMP-0006", "负责人": "赵六", "生效版本": "1.0.0", "附注": "同标签对照：宿主（Node 22）与镜像环境（Node 20，同一份锁文件 npm ci）各产出7个发布文件，sha256逐一相同，合计205479B；收到更正后仅存档备查，不再作为当前发布基准；比较单 builds/observations/round1-host-vs-image.json"
+    },
+    {
+      "id": 7, "status": "待确认", "pending": true, "abnormal": false,
+      "基准版本": "1.0.0", "对比版本": "1.0.1", "体积差异": "+230.55KB",
+      "登记编号": "COMP-0007", "负责人": "赵六", "生效版本": "1.0.1", "附注": "按更正另立的当前发布基准：发布人李四产出无压缩第三套制品，7个文件合计441566B，较旧基准205479B增加236087B（+230.55KB）；比较单 builds/observations/round2-old-vs-current.json"
     }
   ],
   "brotli": [
